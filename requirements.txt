@@ -1,0 +1,31 @@
+# Core streaming and messaging
+kafka-python==2.0.2
+
+# Cloud storage and data lake
+boto3==1.34.0
+botocore==1.34.0
+
+# Data warehouse connectivity
+snowflake-connector-python==3.6.0
+
+# Data transformation and modeling
+dbt-core==1.7.0
+dbt-snowflake==1.7.0
+
+# API integration and HTTP requests
+requests==2.31.0
+
+# Data processing and utilities
+pandas==2.1.4
+numpy==1.24.4
+
+# Logging and monitoring
+structlog==23.2.0
+
+# Development and testing
+pytest==7.4.3
+black==23.12.0
+flake8==6.1.0
+
+# Environment management
+python-dotenv==1.0.0

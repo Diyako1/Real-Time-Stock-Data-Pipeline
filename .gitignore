@@ -1,0 +1,78 @@
+# Environment and configuration files
+config.env
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+airflow/logs/
+
+# Docker
+.docker/
+
+# DBT
+dbt_packages/
+target/
+dbt_modules/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Data files (don't commit actual data)
+data/
+*.csv
+*.json
+*.parquet
+
+# Secrets and credentials
+secrets/
+credentials/
+*.pem
+*.key
+*.crt
