@@ -89,7 +89,7 @@ initialize_airflow() {
         --firstname Admin \
         --lastname User \
         --role Admin \
-        --email admin@example.com \
+        --email admin@localhost \
         --password admin123
     
     print_success "Airflow initialized successfully"

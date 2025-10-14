@@ -21,14 +21,14 @@
 
 ```bash
 # Clone the repository
-git clone <your-repository-url>
-cd stock-analytics-platform
+git clone https://github.com/Diyako1/Real-Time-Stock-Data-Pipeline.git
+cd Real-Time-Stock-Data-Pipeline
 
 # Copy configuration template
 cp config.env.template config.env
 
 # Edit configuration with your credentials
-nano config.env  # or use your preferred editor
+nano config.env
 ```
 
 ### 2. Automated Deployment
@@ -103,10 +103,10 @@ stocks_mds:
   outputs:
     prod:
       type: snowflake
-      account: <your_account>
-      user: <your_username>
-      password: <your_password>
-      role: <your_role>
+      account: your_snowflake_account
+      user: your_snowflake_username
+      password: your_snowflake_password
+      role: your_snowflake_role
       database: STOCKS_MDS
       warehouse: COMPUTE_WH
       schema: COMMON
@@ -164,7 +164,7 @@ SELECT * FROM STOCKS_MDS.COMMON.gold_kpi;
 1. Open Power BI Desktop
 2. Get Data → More → Snowflake
 3. Configure connection:
-   - **Server**: `<your_account>.snowflakecomputing.com`
+   - **Server**: `your_account.snowflakecomputing.com`
    - **Warehouse**: `COMPUTE_WH`
    - **Database**: `STOCKS_MDS`
 
